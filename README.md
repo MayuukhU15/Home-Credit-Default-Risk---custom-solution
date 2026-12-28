@@ -57,3 +57,7 @@ Instead of a simple average, the pipeline utilizes an advanced Out-of-Fold (OOF)
 	%cd "/content/drive/MyDrive/your_directory"
  - Run all cells to train, validate, blend, and download your optimal
    submission.
+
+## Dataset link
+
+ - https://www.kaggle.com/datasets/mayuukhupadhyay/home-credit-default-risk-modified-dataset
